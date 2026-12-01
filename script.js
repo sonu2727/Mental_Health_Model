@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = "";;
+  const API_BASE = "https://mental-health-model-o4mm.onrender.com";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
